@@ -216,6 +216,9 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
+- [remmap-agent-config-audit](./remmap-agent-config-audit/) - Audits MCP server configs, agent skills, and instruction files with the RemMap CLI and proposes fixes.
+- [remmap-harden-mcp-config](./remmap-harden-mcp-config/) - Hardens MCP client configuration by previewing deterministic fixes and proposing manual hardening steps.
+- [remmap-premerge-supply-chain](./remmap-premerge-supply-chain/) - Checks branch or staged changes for dependency, MCP, skill, CI, and secret risks before merge.
 - [threat-hunting-with-sigma-rules](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) - Use Sigma detection rules to hunt for threats and analyze security events.
 
 ### Assistive Technology
